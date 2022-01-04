@@ -85,3 +85,4 @@
 * [Two-phase commit protocol](https://en.wikipedia.org/wiki/Two-phase_commit_protocol)
 * [Service-orientated Architecture](https://en.wikipedia.org/wiki/Service-oriented_architecture)
 * Devops vs Agile: DevOps is a practice of bringing development and operations teams together whereas Agile is an iterative approach that focuses on collaboration, customer feedback and small rapid releases. DevOps focuses on constant testing and delivery while the Agile process focuses on constant changes
+* Nonfunctional Requirements (NFRs) define system attributes such as security, reliability, performance, maintainability, scalability, and usability
