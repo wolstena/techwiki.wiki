@@ -18,17 +18,25 @@
 * [Not Just Events: Developing Asynchronous Microservices • Chris Richardson](https://www.youtube.com/watch?v=kyNL7yCvQQc) • Chris Richardson
 * 
 
-## AWS
+# Testing
+* [Difference between Unit Testing and System Testing](https://www.geeksforgeeks.org/difference-between-unit-testing-and-system-testing/)
+* [Difference between Unit Testing and Integration Testing](https://www.geeksforgeeks.org/difference-between-unit-testing-and-integration-testing/)
+* [Difference between System Testing and Integration Testing](https://www.geeksforgeeks.org/difference-between-system-testing-and-integration-testing/)
+
+# AWS
 [How do I integrate an API Gateway REST API with an Application Load Balancer?](https://aws.amazon.com/premiumsupport/knowledge-center/api-gateway-application-load-balancers/)
 
-## Process
+# Process
 * [Event Storming](https://en.wikipedia.org/wiki/Event_storming)
 * [https://www.eventstorming.com/](https://www.eventstorming.com/)
 
+# Python
+* [WSGI](https://en.wikipedia.org/wiki/Web_Server_Gateway_Interface)
+* [https://docs.pylonsproject.org/projects/waitress/en/latest/](Waitress)
 
-## Programming Definitions
+# Programming Definitions
 * [First-class citizen](https://en.wikipedia.org/wiki/First-class_citizen)
 * [Extract, transform, load](https://en.wikipedia.org/wiki/Extract,_transform,_load)
 * Atomicity: An atomic transaction is an indivisible and irreducible series of database operations such that either all occurs, or nothing occurs. A guarantee of atomicity prevents updates to the database occurring only partially, which can cause greater problems than rejecting the whole series outright.
 * [Two-phase commit protocol](https://en.wikipedia.org/wiki/Two-phase_commit_protocol)
-* 
+* [Service-orientated Architecture](https://en.wikipedia.org/wiki/Service-oriented_architecture)
