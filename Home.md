@@ -30,14 +30,24 @@
 * [Agile vs. waterfall project management](https://www.atlassian.com/agile/project-management/project-management-intro)
 * [Event Storming](https://en.wikipedia.org/wiki/Event_storming)
 * [https://www.eventstorming.com/](https://www.eventstorming.com/)
+* [https://www.simplilearn.com/tutorials/devops-tutorial/devops-interview-questions](Devops Questions)
 
 # Python
+* [https://dev.to/rf_schubert/how-to-create-a-pip-package-and-host-on-private-github-repo-58pa](PIP in Github)
+* [file:///C:/Users/paul/Downloads/regex_slides.pdf](Regexes)
 * [WSGI](https://en.wikipedia.org/wiki/Web_Server_Gateway_Interface)
+
+# Docker
+* [https://aws.amazon.com/blogs/opensource/demystifying-entrypoint-cmd-docker/](Entrypoint and CMD)
+*
+
+## Libraries
 * [https://docs.pylonsproject.org/projects/waitress/en/latest/](Waitress)
 
 # Programming Definitions
 * [First-class citizen](https://en.wikipedia.org/wiki/First-class_citizen)
 * [Extract, transform, load](https://en.wikipedia.org/wiki/Extract,_transform,_load)
 * Atomicity: An atomic transaction is an indivisible and irreducible series of database operations such that either all occurs, or nothing occurs. A guarantee of atomicity prevents updates to the database occurring only partially, which can cause greater problems than rejecting the whole series outright.
+* [How is encapsulation different in object-oriented programming and functional programming?](https://www.quora.com/How-is-encapsulation-different-in-object-oriented-programming-and-functional-programming?share=1)
 * [Two-phase commit protocol](https://en.wikipedia.org/wiki/Two-phase_commit_protocol)
 * [Service-orientated Architecture](https://en.wikipedia.org/wiki/Service-oriented_architecture)
