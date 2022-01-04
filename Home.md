@@ -27,6 +27,7 @@
 [How do I integrate an API Gateway REST API with an Application Load Balancer?](https://aws.amazon.com/premiumsupport/knowledge-center/api-gateway-application-load-balancers/)
 
 # Process
+* [Agile vs. waterfall project management](https://www.atlassian.com/agile/project-management/project-management-intro)
 * [Event Storming](https://en.wikipedia.org/wiki/Event_storming)
 * [https://www.eventstorming.com/](https://www.eventstorming.com/)
 
