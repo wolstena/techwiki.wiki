@@ -45,8 +45,7 @@
 # CICD
 
 ## Software
-# [Octopus  Release Mgt.](https://octopus.com/)
-
+* [Octopus  Release Mgt.](https://octopus.com/)
 
 # Python
 * [https://dev.to/rf_schubert/how-to-create-a-pip-package-and-host-on-private-github-repo-58pa](PIP in Github)
@@ -69,7 +68,9 @@
 
 # Docker
 * [https://aws.amazon.com/blogs/opensource/demystifying-entrypoint-cmd-docker/](Entrypoint and CMD)
-*
+* [https://iximiuz.com/en/posts/container-networking-is-simple/](Container Networking)
+* [Attach vs Exec](https://iximiuz.com/en/posts/containers-101-attach-vs-exec/)
+* [Service Discover in K8S](https://iximiuz.com/en/posts/service-discovery-in-kubernetes/)
 
 # Programming Definitions
 * [https://semver.org/](Semantic Versioning)
