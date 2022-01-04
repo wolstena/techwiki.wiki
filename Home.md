@@ -11,6 +11,9 @@
 * [12 Microservices Best Practices](https://marutitech.com/microservices-best-practices/)
 * [The Anatomy of a Distributed System](https://www.infoq.com/presentations/health-distributed-system/?utm_source=youtube&utm_medium=link&utm_campaign=qcontalks)
 * [https://microservices.io/](https://microservices.io/)
+* [System Design: Challenges In Distributed Systems (Availability)](https://ravisystemdesign.substack.com/p/system-design-challenges-in-distributed)
+* [Principles Of The Microservice Architecture](https://ravisystemdesign.substack.com/p/principles-of-the-microservice-architecture)
+* [Patterns of Distributed Systems](https://martinfowler.com/articles/patterns-of-distributed-systems/)
 
 ## Videos
 * [The Anatomy of a Distributed System](https://www.youtube.com/watch?v=1TIzPL4878Q)
@@ -34,9 +37,16 @@
 * [Event Storming](https://en.wikipedia.org/wiki/Event_storming)
 * [https://www.eventstorming.com/](https://www.eventstorming.com/)
 * [https://www.simplilearn.com/tutorials/devops-tutorial/devops-interview-questions](Devops Questions)
+* [https://www.atlassian.com/agile/kanban/kanban-vs-scrum](Kanban vs Scrum)
 
 # Git
 * [https://trunkbaseddevelopment.com/continuous-delivery/](Trunk-based Development)
+
+# CICD
+
+## Software
+# [Octopus  Release Mgt.](https://octopus.com/)
+
 
 # Python
 * [https://dev.to/rf_schubert/how-to-create-a-pip-package-and-host-on-private-github-repo-58pa](PIP in Github)
@@ -44,9 +54,14 @@
 * [WSGI](https://en.wikipedia.org/wiki/Web_Server_Gateway_Interface)
 * [WSGI Servers](https://www.fullstackpython.com/wsgi-servers.html)
 * [Unit Testing and Linting](https://www.earthdatascience.org/blog/unit-testing-linting-ci-python/)
+* [Flask Testing](https://flask.palletsprojects.com/en/1.0.x/testing/)
+* [Guide to Python Flask Unit Testing](https://stanford-code-the-change-guides.readthedocs.io/en/latest/guide_flask_unit_testing.html#getting-started)
+* [Testing Flask apps with Pytest](https://iammehdi.medium.com/testing-flask-apps-with-pytest-5b7af093c53d)
+* [Build a REST API using Flask](https://www.geeksforgeeks.org/python-build-a-rest-api-using-flask/)
 
 ## Libraries
 * [https://docs.pylonsproject.org/projects/waitress/en/latest/](Waitress)
+* [Pytest](https://docs.pytest.org/en/6.2.x/getting-started.html)
 
 ## Problems
 * [Search list of dictionariies](https://stackoverflow.com/questions/8653516/python-list-of-dictionaries-search)
@@ -69,3 +84,4 @@
 * [How is encapsulation different in object-oriented programming and functional programming?](https://www.quora.com/How-is-encapsulation-different-in-object-oriented-programming-and-functional-programming?share=1)
 * [Two-phase commit protocol](https://en.wikipedia.org/wiki/Two-phase_commit_protocol)
 * [Service-orientated Architecture](https://en.wikipedia.org/wiki/Service-oriented_architecture)
+* Devops vs Agile: DevOps is a practice of bringing development and operations teams together whereas Agile is an iterative approach that focuses on collaboration, customer feedback and small rapid releases. DevOps focuses on constant testing and delivery while the Agile process focuses on constant changes
