@@ -12,9 +12,7 @@
 * [Tips for designing distributed systems](https://circleci.com/blog/distributed-systems/)
 * [12 Microservices Best Practices](https://marutitech.com/microservices-best-practices/)
 * [The Anatomy of a Distributed System](https://www.infoq.com/presentations/health-distributed-system/?utm_source=youtube&utm_medium=link&utm_campaign=qcontalks)
-
 * [System Design: Challenges In Distributed Systems (Availability)](https://ravisystemdesign.substack.com/p/system-design-challenges-in-distributed)
-
 * [Patterns of Distributed Systems](https://martinfowler.com/articles/patterns-of-distributed-systems/)
 
 ## Videos
